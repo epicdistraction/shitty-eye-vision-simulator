@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/TerrainGenerator.gd" id="2_terrain"]
+[ext_resource type="Script" path="res://scripts/DesertScatter.gd" id="3_scatter"]
+[ext_resource type="Script" path="res://scripts/PlayerController.gd" id="4_player"]
+[ext_resource type="Script" path="res://scripts/VisionOverlay.gd" id="5_overlay"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="TerrainGenerator" type="Node3D" parent="."]
+script = ExtResource("2_terrain")
+
+[node name="DesertScatter" type="Node3D" parent="."]
+script = ExtResource("3_scatter")
+
+[node name="Player" type="Node3D" parent="."]
+script = ExtResource("4_player")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Player"]
+unique_name_in_owner = true
+current = true
+near = 0.03
+far = 850.0
+fov = 88.0
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="VisionOverlay" type="CanvasLayer" parent="."]
+script = ExtResource("5_overlay")
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+layer = 20
