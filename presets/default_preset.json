@@ -1,6 +1,6 @@
 {
 	"floaters": {
-		"large_count": 60,
+		"large_count": 200,
 		"large_damping": 2.05,
 		"large_opacity": 0.39,
 		"large_response": 0.38,
@@ -11,7 +11,7 @@
 			"x": 69.0,
 			"y": 260.0
 		},
-		"small_count": 34,
+		"small_count": 60,
 		"small_damping": 4.8,
 		"small_opacity": 0.82,
 		"small_response": 1.15,
